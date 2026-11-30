@@ -1,0 +1,43 @@
+
+.title {
+    background-color: lightcoral;
+    color: white;
+}
+
+.header {
+    box-sizing: border-box;
+    background-color: lightcoral;
+    color: white;
+}
+
+.bio {
+    background-color: lightcoral;
+    color: white;
+}
+
+.mff {
+    background-color: white;
+    color: red;
+}
+
+.red {
+    color: red;
+}
+
+.black {
+    color: black;
+}
+
+.footer {
+    background-color: white;
+    color: darkred;
+}
+
+.profile {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 100%;
+    display: block;
+    margin: 20px auto;
+}
